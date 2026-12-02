@@ -463,7 +463,7 @@ class Actions:
 
     def download_in_app(self, song):
         if not DOWNLOADER.is_file():
-            self.problem("The built-in downloader is unavailable. Use Attach local audio.")
+            self.problem("Install yt-dlp on PATH or place yt-dlp.exe in the Tools folder. You can also use Attach local audio.")
             return
         try:
             folder, arguments = download_job(song)

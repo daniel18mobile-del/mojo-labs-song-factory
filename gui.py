@@ -14,7 +14,7 @@ from gui_actions import Actions, BatchIpadTransfer, BatchUltimateGuitar, choose_
 from library import ROOT, connect, get, patch, songs, read_json, write_json
 import ultimate_guitar
 
-APP_VERSION = "1.0.51"  # Bump this with each app update.
+APP_VERSION = "1.0.52"  # Bump this with each app update.
 MOJO_LABS_URL = "https://mojolabsai.com/"
 QUEUE = ROOT / "Projects" / "queue.json"
 COLUMNS = ("Song title", "Artist", "Version", "Source", "Approval", "Audio", "Stems",

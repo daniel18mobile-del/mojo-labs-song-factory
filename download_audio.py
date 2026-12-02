@@ -5,7 +5,9 @@ from uuid import uuid4
 from library import ROOT, directory, probe
 from sources import watch_url
 
-DOWNLOADER = Path(shutil.which("yt-dlp") or ROOT / "Tools" / "yt-dlp.exe")
+LOCAL_DOWNLOADER = ROOT / "Tools" / "yt-dlp.exe"
+DOWNLOADER = (LOCAL_DOWNLOADER if LOCAL_DOWNLOADER.is_file()
+              else Path(shutil.which("yt-dlp") or LOCAL_DOWNLOADER))
 
 def download_job(song):
     url = watch_url(song["url"])

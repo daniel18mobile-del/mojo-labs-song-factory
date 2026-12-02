@@ -12,7 +12,7 @@ Use a Windows folder where you have write access. The app stores its library, me
 
 With an NVIDIA GPU, use `-RoFormer` to install the optional separator environment. It also needs Python 3.12. Supply `BS-Roformer-SW.ckpt` and `BS-Roformer-SW.yaml` under `Models/roformer/` to enable RoFormer. The optional karaoke separation uses `Models/UVR/UVR_MDXNET_KARA_2.onnx`. Obtain model files from their respective providers under their own terms.
 
-Local audio works without a YouTube key, yt-dlp or 4K Video Downloader+. For approved automated downloads, install yt-dlp on PATH (or place its executable under `Tools/`) and follow yt-dlp's runtime setup. Ranked YouTube searches use your own API key, saved in Windows Credential Manager. Attach recordings and charts you have permission to use.
+Local audio works without a YouTube key, yt-dlp or 4K Video Downloader+. For approved automated downloads, install a current [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) and follow its [JavaScript runtime setup](https://github.com/yt-dlp/yt-dlp/wiki/EJS). Song Factory checks `Tools/yt-dlp.exe` first, then PATH. Ranked YouTube searches use your own API key, saved in Windows Credential Manager. Attach recordings and charts you have permission to use.
 
 ## Prepare and export a song
 
