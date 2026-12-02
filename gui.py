@@ -4,7 +4,8 @@ from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
-from PySide6.QtCore import QItemSelectionModel, QLockFile, QProcess, QTimer, Qt
+from PySide6.QtCore import QItemSelectionModel, QLockFile, QProcess, QTimer, Qt, QUrl
+from PySide6.QtGui import QDesktopServices
 from PySide6.QtWidgets import (QApplication, QGridLayout, QGroupBox, QHeaderView, QHBoxLayout, QInputDialog, QLabel,
     QLineEdit, QMainWindow, QMessageBox, QPlainTextEdit, QProgressDialog, QPushButton, QTableWidget, QTableWidgetItem,
     QVBoxLayout, QWidget)
@@ -13,7 +14,8 @@ from gui_actions import Actions, BatchIpadTransfer, BatchUltimateGuitar, choose_
 from library import ROOT, connect, get, patch, songs, read_json, write_json
 import ultimate_guitar
 
-APP_VERSION = "1.0.50"  # Bump this with each app update.
+APP_VERSION = "1.0.51"  # Bump this with each app update.
+MOJO_LABS_URL = "https://mojolabsai.com/"
 QUEUE = ROOT / "Projects" / "queue.json"
 COLUMNS = ("Song title", "Artist", "Version", "Source", "Approval", "Audio", "Stems",
            "Lyrics", "Chords", "Click", "Export", "Quality control")
@@ -55,6 +57,10 @@ class Factory(QMainWindow, Actions):
         version.setObjectName("appVersion")
         heading.addWidget(version, alignment=Qt.AlignVCenter)
         heading.addStretch()
+        website = QPushButton("Mojo Labs website")
+        website.setToolTip(MOJO_LABS_URL)
+        website.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(MOJO_LABS_URL)))
+        heading.addWidget(website, alignment=Qt.AlignVCenter)
         outer.addLayout(heading)
         subtitle = QLabel("Set preparation  /  Sources, stems, timing and Stage Traxx")
         subtitle.setObjectName("subtitle")
