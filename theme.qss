@@ -1,0 +1,30 @@
+QWidget { background: #111722; color: #e9eef8; font: 13px "Segoe UI"; }
+QLabel#title { font-size: 29px; font-weight: 700; color: #fcf7ea; }
+QLabel#subtitle { color: #a5b5cb; padding-bottom: 5px; }
+QLabel#dashboard { padding: 12px; background: #233148; color: #f9d487; border-radius: 6px; font-weight: 600; }
+QGroupBox { border: 1px solid #30415a; border-radius: 6px; margin-top: 10px; padding: 13px 8px 4px; font-weight: 600; }
+QGroupBox::title { subcontrol-origin: margin; left: 9px; color: #f9d487; }
+QPushButton { background: #263650; border: 1px solid #3c5271; border-radius: 4px; padding: 7px 10px; min-height: 16px; }
+QPushButton:hover { background: #324d72; }
+QPushButton:disabled { color: #78899e; background: #202a3a; }
+QTableWidget { background: #182130; alternate-background-color: #1e2a3b; gridline-color: #2a3a50; selection-background-color: #35587c; border: 1px solid #30415a; }
+QHeaderView::section { padding: 8px; background: #263650; color: #e6edf7; border: 0; border-right: 1px solid #3c5271; }
+QLineEdit, QPlainTextEdit, QComboBox, QSpinBox, QDoubleSpinBox { background: #1a2536; border: 1px solid #3c5271; padding: 4px; selection-background-color: #35587c; }
+QTabBar::tab { background: #263650; padding: 7px; }
+QTabBar::tab:selected { background: #35587c; }
+
+QPushButton[workflow="true"] {
+    background: #f9d487;
+    color: #111722;
+    border-color: #ffe2a6;
+    font-weight: 600;
+}
+QPushButton[workflow="true"]:hover { background: #ffe2a6; }
+QPushButton[workflow="true"]:pressed { background: #dfb565; }
+QPushButton[workflow="true"]:disabled {
+    background: #353044;
+    color: #b1a4ad;
+    border-color: #4d4456;
+}
+
+QLabel#appVersion { color: #a5b5cb; padding: 2px 8px; }

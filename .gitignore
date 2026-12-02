@@ -1,0 +1,45 @@
+# Local song data, tools and private assets
+/Projects/
+/SongList/
+/Sources/
+/OriginalAudio/
+/Stems/
+/BackingTracks/
+/Lyrics/
+/Chords/
+/ClickTracks/
+/Downloads/
+/StageTraxxExports/
+/iPadExports/
+/Backups/
+/Models/
+/Logs/
+/Tools/
+/Assets/
+/NOTES.md
+
+# Python environments and build outputs
+/.venv/
+/.separator-test/
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Media, credentials and machine-local files
+.env
+.env.*
+*.sqlite*
+*.db
+*.log
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.mp4
+*.onnx
+*.ckpt
+*.pt
+*.pem
+*.key

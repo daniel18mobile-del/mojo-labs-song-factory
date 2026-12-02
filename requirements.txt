@@ -1,0 +1,9 @@
+beat-this==1.1.0
+demucs==4.0.1
+librosa==0.11.0
+numpy==1.26.4
+openai-whisper==20250625
+openpyxl==3.1.5
+PySide6==6.9.3
+scipy==1.15.3
+soundfile==0.13.1
