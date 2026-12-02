@@ -1,6 +1,6 @@
 # Mojo Labs Song Factory
 
-A Windows desktop app for preparing backing tracks for live performance. Separate stems, build a drummer click, review timed lyrics and chords, and export a package for Stage Traxx on iPad.
+A Windows desktop app for preparing backing tracks for live performance. Start with a YouTube URL for an approved download or attach a local audio file directly. Separate stems, build a drummer click, review timed lyrics and chords, and export a package for Stage Traxx on iPad.
 
 ## Install on Windows
 
